@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JokerCorp - Download VIP</title>
+    <meta name="description" content="Libere seu acesso VIP.">
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="decorations">
+        <div class="flag purple"></div>
+        <div class="flag orange"></div>
+        <div class="flag red"></div>
+        <div class="flag purple"></div>
+        <div class="flag orange"></div>
+        <div class="flag red"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1 class="logo">JOKERCORP <span class="badge">FREE</span></h1>
+        </header>
+
+        <section class="card">
+            <div class="tutorial-box">
+                <h3>COMO LIBERAR O DOWNLOAD</h3>
+                <ol>
+                    <li>Inscreva-se no canal: <a href="https://www.youtube.com/@JokerCorpCheats" target="_blank" class="channel-link">@JokerCorpCheats <span>↗</span></a></li>
+                    <li>Tire uma print legível onde aparece o botão de "Inscrito" e o nome do canal.</li>
+                    <li>Envie a imagem abaixo para análise.</li>
+                </ol>
+            </div>
+            
+            <form id="uploadForm">
+                <div class="upload-area" id="dropZone">
+                    <input type="file" id="screenshotInput" name="screenshot" accept="image/*" required>
+                    <label for="screenshotInput" class="upload-label">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                        <span id="fileName">SELECIONAR ARQUIVO DA PRINT</span>
+                    </label>
+                </div>
+                
+                <button type="submit" id="submitBtn" class="btn-primary" disabled>
+                    <span class="btn-text">INICIAR ANÁLISE</span>
+                    <span class="loader" style="display: none;"></span>
+                </button>
+            </form>
+
+            <div id="resultArea" class="result-area" style="display: none;">
+                <!-- O botão de download aparecerá aqui -->
+            </div>
+        </section>
+        
+        <footer>
+            <p>JOKERCORP NETWORK</p>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
